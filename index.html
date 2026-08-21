@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karimpur Club | Kali Puja 2026</title>
+  <meta name="description" content="Karimpur Club 2026 Kali Puja — আলো, ঐতিহ্য ও নতুন প্রত্যাশার উৎসব।">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">🪔 KARIMPUR CLUB</div>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">শুভ কালীপূজা ২০২৬</p>
+      <h1>Karimpur Club</h1>
+      <h2>কালীপূজা ২০২৬</h2>
+      <p class="tagline">আলো • ঐতিহ্য • একতার উৎসব</p>
+
+      <div class="countdown" id="countdown">
+        <div><span id="days">00</span><small>দিন</small></div>
+        <div><span id="hours">00</span><small>ঘণ্টা</small></div>
+        <div><span id="minutes">00</span><small>মিনিট</small></div>
+        <div><span id="seconds">00</span><small>সেকেন্ড</small></div>
+      </div>
+      <p class="date">📅 ৯ নভেম্বর ২০২৬ &nbsp; | &nbsp; 📍 Karimpur</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <p class="section-label">আমাদের এবারের ভাবনা</p>
+      <h2>আলো</h2>
+      <p>
+        অন্ধকারকে দূরে সরিয়ে আলোর পথে এগিয়ে চলাই আমাদের এবারের প্রচেষ্টা।
+        Karimpur Club-এর কালীপূজা ২০২৬-এ ঐতিহ্য, সৃজনশীলতা ও মানুষের মিলনকে
+        একসঙ্গে তুলে ধরার আমাদের ছোট্ট প্রয়াস।
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="cards">
+        <article class="card">
+          <span>🪔</span>
+          <h3>আলোর উৎসব</h3>
+          <p>আলো ও সৌন্দর্যের আবহে পূজার আনন্দকে আরও বিশেষ করে তোলার উদ্যোগ।</p>
+        </article>
+        <article class="card">
+          <span>🤝</span>
+          <h3>একতার বন্ধন</h3>
+          <p>সবাইকে সঙ্গে নিয়ে উৎসবকে আরও আনন্দময় করে তোলাই আমাদের লক্ষ্য।</p>
+        </article>
+        <article class="card">
+          <span>🌺</span>
+          <h3>ঐতিহ্যের ছোঁয়া</h3>
+          <p>আমাদের সংস্কৃতি ও কালীপূজার ঐতিহ্যকে নতুনভাবে তুলে ধরার চেষ্টা।</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section music">
+      <p class="section-label">পূজার আবহ</p>
+      <h2>🎵 কালীপূজার গান</h2>
+      <p>নিজের MP3 ফাইল <b>music.mp3</b> নামে এই website-এর folder-এ রাখলে নিচের player-এ গান বাজবে।</p>
+      <audio controls>
+        <source src="music.mp3" type="audio/mpeg">
+        আপনার browser audio playback support করে না।
+      </audio>
+    </section>
+
+    <section class="section gallery">
+      <p class="section-label">আমাদের স্মৃতি</p>
+      <h2>📸 Gallery</h2>
+      <div class="gallery-grid">
+        <div>ছবি ১</div><div>ছবি ২</div><div>ছবি ৩</div><div>ছবি ৪</div>
+      </div>
+      <p class="hint">এই জায়গাগুলোতে নিজের পূজার ছবি বসাতে পারবে।</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="section-label">বিজ্ঞাপন / Advertisement</p>
+      <h2>আমাদের সঙ্গে যোগাযোগ করুন</h2>
+      <p>Karimpur Club-এর কালীপূজায় বিজ্ঞাপন দিতে বা সহযোগিতার জন্য যোগাযোগ করুন।</p>
+      <div class="contact-box">
+        <strong>Kousik Sarkar</strong>
+        <span>📍 Karimpur</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🪔 Karimpur Club • Kali Puja 2026</p>
+    <p>আলো ছড়িয়ে পড়ুক সবার জীবনে ❤️</p>
+  </footer>
+
+  <script>
+    const target = new Date("2026-11-09T00:00:00+05:30").getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = target - now;
+      if (diff <= 0) {
+        document.getElementById("countdown").innerHTML =
+          '<div class="live">🪔 শুভ কালীপূজা! 🪔</div>';
+        return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById("days").textContent = String(d).padStart(2, "0");
+      document.getElementById("hours").textContent = String(h).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(m).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(s).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
